@@ -575,8 +575,10 @@
   overflow:hidden;
   border-radius:12px;
 }
-/* placeholder cards (no partner logos yet), one quiet tint per shop group — as in rewards.css */
-.ap-voucher__card{box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);}
+.ap-voucher__card--paypal{background:#001C64;}
+.ap-voucher__image{display:block;width:100%;height:auto;}
+/* Placeholder cards share the same tints as rewards.css. */
+.ap-voucher__card:not(.ap-voucher__card--paypal){box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);}
 .ap-voucher__card svg{width:34px;height:auto;}
 .ap-voucher__card--money{background:linear-gradient(135deg,#173a29,#0b1a12);color:#7CF0BE;}
 .ap-voucher__card--games{background:linear-gradient(135deg,#1d2638,#10141e);color:#A9BEF2;}

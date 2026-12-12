@@ -44,13 +44,12 @@ const DATA = {
     { reward: 85, minutes: 5 },
     { reward: 210, minutes: 12 },
   ],
-  // No partner logos: Claimo has no permission yet to use the logos of PayPal or of
-  // gift-card brands, so the shop shows neutral placeholders by kind of reward (same
-  // as the rewards section, tools/rewards/build.mjs). Kind → app shop item:
-  // cash = PayPal, prepaid = Visa, console = PlayStation / Nintendo,
+  // PayPal uses the original artwork from the app. Other rewards use neutral
+  // placeholders by kind of reward. Kind → app shop item:
+  // prepaid = Visa, console = PlayStation / Nintendo,
   // appstore = Google Play, shopping = Amazon, streaming = Netflix.
   vouchers: [
-    { key: 'cash', group: 'money', from: 2000 },
+    { key: 'paypal', group: 'money', from: 2000 },
     { key: 'prepaid', group: 'money', from: 2000 },
     { key: 'console', group: 'games', from: 2000 },
     { key: 'appstore', group: 'games', from: 2500 },
@@ -61,7 +60,6 @@ const DATA = {
 
 // Line icons (24 × 24, stroke) for the placeholder cards.
 const VOUCHER_ICONS = {
-  cash: '<rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/>',
   prepaid: '<rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 14.5h4"/>',
   console: '<path d="M6 11h4M8 9v4"/><path d="M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6L2 15a3 3 0 0 0 5.4 2l1-1.3a2 2 0 0 1 1.6-.7h4a2 2 0 0 1 1.6.7l1 1.3A3 3 0 0 0 22 15l-.7-6.4A4 4 0 0 0 17.3 5z"/>',
   appstore: '<rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="m10 8.5 5 3.5-5 3.5z"/>',
@@ -172,7 +170,9 @@ function build(lang, a) {
               <div class="ap-chips">${t.groups.map((g, i) => `<span class="ap-chip${i === 0 ? ' is-active' : ''}">${g}</span>`).join('')}</div>
               <div class="ap-vouchers">
                 ${DATA.vouchers.map((v) => `<div class="ap-voucher">
-                  <span class="ap-voucher__card ap-voucher__card--${v.group}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${VOUCHER_ICONS[v.key]}</svg></span>
+                  ${v.key === 'paypal'
+                    ? `<span class="ap-voucher__card ap-voucher__card--paypal">${img('paypal-card.png', 'ap-voucher__image', 441, 272)}</span>`
+                    : `<span class="ap-voucher__card ap-voucher__card--${v.group}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${VOUCHER_ICONS[v.key]}</svg></span>`}
                   <p class="ap-voucher__name">${t.vouchers[v.key]}</p>
                   <p class="ap-voucher__from">${fill(t.from, { amount: whole(v.from) })}</p>
                 </div>`).join('\n                ')}
