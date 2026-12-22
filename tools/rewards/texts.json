@@ -1,8 +1,8 @@
 {
   "de": {
-    "title": "Auszahlen per <span class=\"rw__accent\">PayPal oder Gutschein.</span>",
-    "lead": "Tausche dein gesammeltes Guthaben gegen PayPal-Auszahlungen und weitere Prämien.",
-    "note": "Weitere Prämien sind als Platzhalter dargestellt. Welche Prämien verfügbar sind, siehst du in der App.",
+    "title": "Auszahlen per <span class=\"rw__accent\">PayPal, Banküberweisung oder Gutschein.</span>",
+    "lead": "Tausche dein gesammeltes Guthaben gegen eine Auszahlung per PayPal oder Banküberweisung und weitere Prämien.",
+    "note": "Banküberweisung per SEPA für Wallets in Euro. Weitere Prämien sind als Platzhalter dargestellt. Welche Prämien verfügbar sind, siehst du in der App.",
     "listLabel": "Prämien-Kategorien",
     "groups": {
       "money": "Geld",
@@ -12,9 +12,10 @@
     },
     "items": {
       "paypal": "PayPal",
+      "banktransfer": "Banküberweisung",
       "prepaid": "Prepaid-Karte",
       "console": "Konsolen-Guthaben",
-      "appstore": "App-Store-Guthaben",
+      "googleplay": "Google Play",
       "shopping": "Shopping-Gutschein",
       "fashion": "Mode-Gutschein",
       "streaming": "Streaming-Gutschein",
@@ -23,9 +24,9 @@
     }
   },
   "en": {
-    "title": "Cash out via <span class=\"rw__accent\">PayPal or gift card.</span>",
-    "lead": "Exchange your earned balance for PayPal payouts and other rewards.",
-    "note": "Other rewards are shown as placeholders. You can see which rewards are available in the app.",
+    "title": "Cash out via <span class=\"rw__accent\">PayPal, bank transfer or gift card.</span>",
+    "lead": "Exchange your earned balance for a payout via PayPal or bank transfer and other rewards.",
+    "note": "Bank transfer via SEPA for euro wallets. Other rewards are shown as placeholders. You can see which rewards are available in the app.",
     "listLabel": "Reward categories",
     "groups": {
       "money": "Money",
@@ -35,9 +36,10 @@
     },
     "items": {
       "paypal": "PayPal",
+      "banktransfer": "Bank transfer",
       "prepaid": "Prepaid card",
       "console": "Console credit",
-      "appstore": "App store credit",
+      "googleplay": "Google Play",
       "shopping": "Shopping gift card",
       "fashion": "Fashion gift card",
       "streaming": "Streaming gift card",

@@ -204,7 +204,7 @@
   .hero__inner{grid-template-columns:minmax(0,1fr);}
 }
 @media (max-width:640px){
-  .hero__title{font-size:clamp(38px,11.4vw,60px);}
+  .hero__title{font-size:clamp(32px,10.2vw,60px);}
   .hero__line{white-space:normal;}
   .hero__actions .btn{flex:1 1 auto;}
   .hero__bonus{left:auto;right:-14px;top:34%;}

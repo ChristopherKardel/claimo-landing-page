@@ -7,7 +7,7 @@
     "hero": {
       "eyebrow": "Für Partner",
       "heading": "Mit Claimo zusammen&shy;arbeiten.",
-      "lead": "Claimo ist eine Rewards-App für Android, ausschließlich für Erwachsene. Nutzer erreichen Ziele in Spielen, Apps und Umfragen und lösen ihr Guthaben per PayPal oder Gutschein ein. Wir verarbeiten Bestätigungen serverseitig und zahlen erst nach Schutzfrist und Prüfung aus.",
+      "lead": "Claimo ist eine Rewards-App für Android, ausschließlich für Erwachsene. Nutzer erreichen Ziele in Spielen, Apps und Umfragen und lösen ihr Guthaben per PayPal, Banküberweisung oder Gutschein ein. Wir verarbeiten Bestätigungen serverseitig und zahlen erst nach Schutzfrist und Prüfung aus.",
       "cta": "Partnerschaft anfragen",
       "subject": "Partnerschaftsanfrage",
       "note": "Postback-Format, Signaturen und Rückbuchungen besprechen wir gern direkt.",
@@ -152,7 +152,7 @@
     "rewards": {
       "eyebrow": "Prämienpartner",
       "title": "Eure Marke im Prämien-Shop.",
-      "lead": "Im Shop der App lösen Nutzer ihr freigegebenes Guthaben ein – per PayPal oder als Gutschein. Dort trifft eure Marke auf Menschen, die sich ihre Prämie bewusst aussuchen.",
+      "lead": "Im Shop der App lösen Nutzer ihr freigegebenes Guthaben ein – per PayPal, Banküberweisung oder als Gutschein. Dort trifft eure Marke auf Menschen, die sich ihre Prämie bewusst aussuchen.",
       "items": [
         [
           "Sichtbar im Shop",
@@ -207,7 +207,7 @@
         ],
         [
           "Auszahlung an Nutzer",
-          "PayPal und Gutscheine, nach Schutzfrist und manueller Prüfung"
+          "PayPal, Banküberweisung und Gutscheine, nach Schutzfrist und manueller Prüfung"
         ]
       ],
       "note": "Die App-Sprachen sind keine Zusage, dass jedes Angebot in jedem Land verfügbar ist."
@@ -251,7 +251,7 @@
     "hero": {
       "eyebrow": "For partners",
       "heading": "Work with Claimo.",
-      "lead": "Claimo is a rewards app for Android, exclusively for adults. Users reach goals in games, apps and surveys and redeem their balance via PayPal or gift cards. We process confirmations on the server and pay out only after a protection period and a review.",
+      "lead": "Claimo is a rewards app for Android, exclusively for adults. Users reach goals in games, apps and surveys and redeem their balance via PayPal, bank transfer or gift cards. We process confirmations on the server and pay out only after a protection period and a review.",
       "cta": "Request a partnership",
       "subject": "Partnership request",
       "note": "We are happy to discuss postback formats, signatures and reversals directly.",
@@ -396,7 +396,7 @@
     "rewards": {
       "eyebrow": "Reward partners",
       "title": "Your brand in the reward shop.",
-      "lead": "In the app’s shop, users redeem their released balance – via PayPal or as a gift card. That is where your brand meets people who choose their reward deliberately.",
+      "lead": "In the app’s shop, users redeem their released balance – via PayPal, bank transfer or as a gift card. That is where your brand meets people who choose their reward deliberately.",
       "items": [
         [
           "Visible in the shop",
@@ -451,7 +451,7 @@
         ],
         [
           "User payouts",
-          "PayPal and gift cards, after the protection period and a manual review"
+          "PayPal, bank transfer and gift cards, after the protection period and a manual review"
         ]
       ],
       "note": "The app languages are no promise that every offer is available in every country."

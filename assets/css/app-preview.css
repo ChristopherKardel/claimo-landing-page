@@ -154,7 +154,7 @@
   line-height:1.08;
   letter-spacing:-.035em;
 }
-.ap-step__text{
+.ap-step__text{text-wrap:balance;
   max-width:420px;
   margin-top:12px;
   font-size:clamp(16px,1.4vw,18px);
@@ -473,9 +473,7 @@
   background:#2B2B2B;
 }
 .ap-meta b{font-size:11px;font-weight:700;line-height:14px;font-variant-numeric:tabular-nums;}
-.ap-meta__store{width:11px;height:13px;object-fit:contain;}
 .ap-meta__star{width:10px;height:10px;}
-.ap-meta__div{width:1px;height:12px;background:rgba(255,255,255,.2);}
 
 /* ---------- Weiter (continue list) ---------- */
 .ap-sechead{display:flex;align-items:center;gap:8px;margin-top:2px;}
@@ -577,6 +575,13 @@
 }
 .ap-voucher__card--paypal{background:#001C64;}
 .ap-voucher__image{display:block;width:100%;height:auto;}
+/* Bank transfer exactly as in the app (VoucherArtwork.tsx), see rewards.css. */
+.ap-voucher__card--bank{background:linear-gradient(121.67deg,#117653,#064331);}
+.ap-voucher__card--bank .ap-voucher__bank-icon{position:absolute;inset:0;margin:auto;width:40%;max-width:none;height:65%;object-fit:contain;}
+/* Google Play exactly as in the app (VoucherArtwork.tsx), see rewards.css. */
+.ap-voucher__card--googleplay{background:#FFFFFF;}
+.ap-voucher__viewport{position:absolute;inset:7%;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.ap-voucher__viewport .ap-voucher__gift-code{flex:none;width:calc(100% / .86);max-width:none;height:calc(100% / .86);object-fit:contain;}
 /* Placeholder cards share the same tints as rewards.css. */
 .ap-voucher__card:not(.ap-voucher__card--paypal){box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);}
 .ap-voucher__card svg{width:34px;height:auto;}

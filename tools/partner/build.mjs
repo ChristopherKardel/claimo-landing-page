@@ -237,7 +237,7 @@ function page(lang, pre) {
     <!-- closing (light-beam block from layout.css, as on the home page) -->
     <section class="container closing">
       <div class="cta" data-reveal>
-        <img class="cta__mark" src="${pre}assets/img/claimo-icon.png" alt="" width="256" height="256" loading="lazy">
+        <img class="cta__mark" src="${pre}assets/img/claimo-icon.png" alt="" width="512" height="512" loading="lazy">
         <h2 class="cta__title">${p.closing.title}</h2>
         <p class="cta__text">${p.closing.text}</p>
         <div class="cta__actions">

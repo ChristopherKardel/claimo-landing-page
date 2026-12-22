@@ -9,7 +9,7 @@
         "items": [
           [
             "Was ist Claimo?",
-            "Eine Rewards-App für Android. Du erreichst Ziele in Spielen, App-Aufgaben oder Umfragen externer Anbieter und erhältst für bestätigte Ziele Guthaben, das du per PayPal oder als Gutschein einlösen kannst."
+            "Eine Rewards-App für Android. Du erreichst Ziele in Spielen, App-Aufgaben oder Umfragen externer Anbieter und erhältst für bestätigte Ziele Guthaben, das du per PayPal, Banküberweisung oder als Gutschein einlösen kannst."
           ],
           [
             "Kostet Claimo etwas?",
@@ -55,7 +55,7 @@
           ],
           [
             "Welche Auszahlungsmethoden gibt es?",
-            "PayPal sowie Gutscheine, zum Beispiel von Amazon, Apple, Google Play, IKEA oder Netflix. Die Auswahl hängt von Land und Wallet-Währung ab. Gutscheincodes kommen nach der Prüfung per E-Mail."
+            "PayPal, Banküberweisung (SEPA, für Wallets in Euro) sowie Gutscheine, zum Beispiel von Amazon, Apple, Google Play, IKEA oder Netflix. Die Auswahl hängt von Land und Wallet-Währung ab. Nach der Prüfung geht eine Überweisung auf dein Bankkonto, Gutscheincodes kommen per E-Mail."
           ],
           [
             "Wie lange dauert eine Auszahlung?",
@@ -63,7 +63,7 @@
           ],
           [
             "Fallen Gebühren an?",
-            "Claimo erhebt keine Auszahlungsgebühr. Belohnungen in anderer Währung werden zum Tageskurs mit derzeit 0,5 % Abschlag umgerechnet. PayPal oder Gutscheinanbieter können eigene Gebühren haben."
+            "Claimo erhebt keine Auszahlungsgebühr. Belohnungen in anderer Währung werden zum Tageskurs mit derzeit 0,5 % Abschlag umgerechnet. PayPal, deine Bank oder Gutscheinanbieter können eigene Gebühren haben."
           ]
         ]
       },
@@ -93,7 +93,7 @@
         "items": [
           [
             "What is Claimo?",
-            "A rewards app for Android. You reach goals in games, app tasks or surveys from external providers and receive balance for confirmed goals, which you can redeem via PayPal or as a gift card."
+            "A rewards app for Android. You reach goals in games, app tasks or surveys from external providers and receive balance for confirmed goals, which you can redeem via PayPal, bank transfer or as a gift card."
           ],
           [
             "Does Claimo cost anything?",
@@ -139,7 +139,7 @@
           ],
           [
             "Which payout methods are there?",
-            "PayPal and gift cards, for example from Amazon, Apple, Google Play, IKEA or Netflix. The selection depends on your country and wallet currency. Gift card codes arrive by email after the review."
+            "PayPal, bank transfer (SEPA, for euro wallets) and gift cards, for example from Amazon, Apple, Google Play, IKEA or Netflix. The selection depends on your country and wallet currency. After the review, transfers go to your bank account and gift card codes arrive by email."
           ],
           [
             "How long does a payout take?",
@@ -147,7 +147,7 @@
           ],
           [
             "Are there any fees?",
-            "Claimo does not charge a payout fee. Rewards in another currency are converted at the daily rate minus a current 0.5% deduction. PayPal or gift card providers may charge their own fees."
+            "Claimo does not charge a payout fee. Rewards in another currency are converted at the daily rate minus a current 0.5% deduction. PayPal, your bank or gift card providers may charge their own fees."
           ]
         ]
       },

@@ -6,11 +6,15 @@
 // index.html, de/index.html and en/index.html. Texts: tools/rewards/texts.json.
 // Styles: assets/css/rewards.css. No JS: the band of cards runs on CSS only.
 //
-// PayPal uses the original artwork from the app. The other cards are neutral
-// placeholders that name the kind of reward.
+// PayPal, bank transfer and Google Play use the original artwork from the app. The other cards are
+// neutral placeholders that name the kind of reward.
+// Google Play: Google approved the logo only in the form the app shows it (Rewards-App
+// VoucherArtwork.tsx). Keep file, name, white card and inset as they are there, and keep
+// the trademark notice in the footer of every page.
+// Bank transfer: icon and gradient as in VoucherArtwork.tsx. SEPA, euro wallets only.
 // Each kind exists in the app's shop (Rewards-App src/data/mockDashboard.ts):
 // prepaid = Visa, console = PlayStation / Nintendo,
-// appstore = Google Play / Apple, shopping = Amazon / IKEA, fashion = H&M,
+// shopping = Amazon / IKEA, fashion = H&M,
 // streaming = Netflix, rides = Uber, travel = Airbnb.
 // Do not state a number of payout options (no "50+").
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -31,7 +35,6 @@ const END = '<!-- REWARDS:END -->';
 const ICONS = {
   prepaid: '<rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 14.5h4"/>',
   console: '<path d="M6 11h4M8 9v4"/><path d="M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6L2 15a3 3 0 0 0 5.4 2l1-1.3a2 2 0 0 1 1.6-.7h4a2 2 0 0 1 1.6.7l1 1.3A3 3 0 0 0 22 15l-.7-6.4A4 4 0 0 0 17.3 5z"/>',
-  appstore: '<rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="m10 8.5 5 3.5-5 3.5z"/>',
   shopping: '<path d="M5.5 7.5h13l-1 12.5h-11z"/><path d="M9 7.5V7a3 3 0 0 1 6 0v.5"/>',
   fashion: '<path d="M12 6.5a2 2 0 1 0-2-2"/><path d="M12 6.5v1.2L3.6 14a1.4 1.4 0 0 0 .9 2.5h15a1.4 1.4 0 0 0 .9-2.5L12 7.7"/>',
   streaming: '<rect x="2.5" y="4.5" width="19" height="13" rx="2.5"/><path d="M8 21h8"/><path d="m10.5 8.5 4 2.5-4 2.5z"/>',
@@ -40,13 +43,20 @@ const ICONS = {
 };
 // Order in the band and the shop group each kind belongs to.
 const CARDS = [
-  ['paypal', 'money'], ['console', 'games'], ['shopping', 'shopping'], ['streaming', 'leisure'],
-  ['prepaid', 'money'], ['appstore', 'games'], ['fashion', 'shopping'], ['travel', 'leisure'], ['rides', 'leisure'],
+  ['paypal', 'money'], ['banktransfer', 'money'], ['console', 'games'], ['shopping', 'shopping'], ['streaming', 'leisure'],
+  ['prepaid', 'money'], ['googleplay', 'games'], ['fashion', 'shopping'], ['travel', 'leisure'], ['rides', 'leisure'],
 ];
 
+// Cards with original brand artwork.
+const ARTWORK = {
+  paypal: (a) => `<div class="rw-card__art rw-card__art--paypal"><img src="${a}assets/img/app/paypal-card.png" alt="" width="441" height="272" decoding="async"></div>`,
+  banktransfer: (a) => `<div class="rw-card__art rw-card__art--bank"><img src="${a}assets/img/app/bank-icon.png" alt="" width="1254" height="1254" decoding="async"></div>`,
+  googleplay: (a) => `<div class="rw-card__art rw-card__art--googleplay"><span class="rw-card__viewport"><img src="${a}assets/img/app/google-play-gift-code.png" alt="" width="2917" height="1843" decoding="async"></span></div>`,
+};
+
 function card(t, [key, group], assetPrefix) {
-  const artwork = key === 'paypal'
-    ? `<div class="rw-card__art rw-card__art--paypal"><img src="${assetPrefix}assets/img/app/paypal-card.png" alt="" width="441" height="272" decoding="async"></div>`
+  const artwork = ARTWORK[key]
+    ? ARTWORK[key](assetPrefix)
     : `<div class="rw-card__art rw-card__art--${group}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[key]}</svg></div>`;
   return `<li class="rw-card">
               ${artwork}

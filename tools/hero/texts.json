@@ -6,7 +6,7 @@
       "Ziele erreichen.",
       "Auszahlen lassen."
     ],
-    "lead": "Spiele, App-Aufgaben und Umfragen externer Anbieter. Bestätigte Ziele bringen Guthaben – einlösbar per PayPal oder als Gutschein.",
+    "lead": "Spiele, App-Aufgaben und Umfragen externer Anbieter. Bestätigte Ziele bringen Guthaben – einlösbar per PayPal, Banküberweisung oder als Gutschein.",
     "ctaHow": "So funktioniert’s",
     "ctaRewards": "Prämien ansehen",
     "facts": "Kostenlos · Keine Einzahlung · Nur ab 18",
@@ -18,7 +18,7 @@
     "noteBody": "Reward erhalten: +{amount} wurden deinem Wallet gutgeschrieben.",
     "notesLabel": "Hinweise zur Startseite",
     "bonusNote": "Willkommensbonus: derzeit einmalig 5,00 in deiner Wallet-Währung für berechtigte neue Konten nach abgeschlossenem Onboarding; einmal pro Gerät, gerätebezogene Voraussetzungen. Nicht sofort auszahlbar, erste Auszahlung ab 20,00. Alle Bedingungen: {terms}.",
-    "bonusTerms": "Nutzungsbedingungen der App, Ziffer 6",
+    "bonusTerms": "Nutzungsbedingungen der App, Ziffer&nbsp;6",
     "screenNote": "App-Ansichten mit Beispieldaten. Angebote und Beträge ändern sich; keine Verdienstgarantie. Spielgrafiken gehören ihren Inhabern."
   },
   "en": {
@@ -28,7 +28,7 @@
       "Reach goals.",
       "Cash out."
     ],
-    "lead": "Games, app tasks and surveys from external providers. Confirmed goals earn balance – redeemable via PayPal or as a gift card.",
+    "lead": "Games, app tasks and surveys from external providers. Confirmed goals earn balance – redeemable via PayPal, bank transfer or as a gift card.",
     "ctaHow": "How it works",
     "ctaRewards": "See rewards",
     "facts": "Free · No deposit · 18+ only",
@@ -40,7 +40,7 @@
     "noteBody": "Reward received: +{amount} was added to your wallet.",
     "notesLabel": "Notes on this page",
     "bonusNote": "Welcome bonus: currently a one-time 5.00 in your wallet currency for eligible new accounts after completed onboarding; once per device, device-based requirements apply. Not immediately payable, first payout from 20.00. Full terms: {terms}.",
-    "bonusTerms": "App Terms of Use, section 6",
+    "bonusTerms": "App Terms of Use, section&nbsp;6",
     "screenNote": "App views with sample data. Offers and amounts change; no earnings guarantee. Game artwork belongs to its owners."
   }
 }

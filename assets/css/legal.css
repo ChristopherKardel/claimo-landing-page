@@ -1,0 +1,141 @@
+/* ==========================================================================
+   Claimo — legal pages, account deletion and 404 in the site design
+   (tokens and fonts from layout.css, same look as home and contact page).
+   Load AFTER the page styles and layout.css: it overrides their older
+   Poppins / pure-black rules. px only, because those pages use 1rem = 1 Figma px.
+   ========================================================================== */
+body{
+  --background:#090909;
+  --surface:#141414;
+  --line:rgba(255,255,255,.1);
+  --accent:#00E386;
+  --accent-bright:#39F0AB;
+  --accent-ink:#031109;
+  --accent-depth:#006940;
+  --text:#F5F5F5;
+  --text-2:#BDBDBD;
+  --text-muted:#969696;
+  --font-heading:'Sora',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-body:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --gutter-x:clamp(16px,4vw,40px);
+  --wide:1200px;
+  background:var(--background);
+  color:var(--text);
+  font-family:var(--font-body);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+@media (min-width:1600px){body{--wide:1280px;}}
+
+/* ---------- page column: left edge in line with the navigation logo ---------- */
+.legal-main,
+.legal-main.deletion-main{
+  max-width:none;
+  margin:0;
+  min-height:60vh;
+  padding:calc(var(--nav-h) + clamp(40px,5vw,72px)) max(var(--gutter-x),calc((100% - var(--wide)) / 2)) clamp(72px,8vw,120px);
+  background:var(--background);
+}
+
+/* ---------- head ---------- */
+.legal-main .legal-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin:0 0 32px;}
+.legal-main .legal-title{
+  margin:0;
+  background:none;
+  color:var(--text);
+  font-family:var(--font-heading);
+  font-size:clamp(28px,4.2vw,48px);
+  font-weight:700;
+  line-height:1.12;
+  letter-spacing:-.035em;
+  text-wrap:balance;
+  hyphens:auto;
+  overflow-wrap:break-word;
+}
+
+/* Website / App switch — same pill as the language switch in the navigation */
+.legal-main .legal-switch{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;}
+.legal-main .legal-switch a.legal-switch__link{
+  padding:7px 18px;
+  border:0;
+  border-radius:999px;
+  color:var(--text-muted);
+  font-size:14px;
+  font-weight:600;
+  line-height:1.4;
+  text-decoration:none;
+  transition:color .2s,background .2s;
+}
+.legal-main .legal-switch a.legal-switch__link:hover{color:var(--text);}
+.legal-main .legal-switch a.legal-switch__link.is-active{background:var(--accent);color:var(--accent-ink);}
+
+/* ---------- text ---------- */
+.legal-main section{max-width:760px;margin:0 0 44px;}
+.legal-main section:last-child{margin-bottom:0;}
+.legal-main h2,
+.legal-main .legal-subtitle{
+  max-width:760px;
+  margin:0 0 14px;
+  color:var(--text);
+  font-family:var(--font-heading);
+  font-size:clamp(19px,2vw,23px);
+  font-weight:700;
+  line-height:1.3;
+  letter-spacing:-.02em;
+  text-wrap:balance;
+}
+.legal-main h3{margin:26px 0 10px;color:var(--text);font-family:var(--font-heading);font-size:17px;font-weight:600;line-height:1.35;}
+.legal-main p,
+.legal-main li{max-width:760px;color:var(--text-2);font-size:16px;font-weight:400;line-height:1.75;}
+.legal-main p{margin:0 0 14px;}
+.legal-main p:last-child{margin-bottom:0;}
+.legal-main ul{margin:0 0 16px;padding-left:22px;list-style:disc;}
+.legal-main li{margin-bottom:8px;}
+.legal-main li::marker{color:var(--accent);}
+.legal-main li:last-child{margin-bottom:0;}
+.legal-main strong{color:var(--text);font-weight:600;}
+.legal-main a{color:var(--accent);overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;}
+.legal-main a:hover{color:var(--accent-bright);}
+.legal-main .legal-note{max-width:760px;margin:24px 0 0;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:var(--surface);}
+.legal-main :focus-visible{outline:2px solid var(--accent);outline-offset:4px;}
+
+/* ---------- account deletion ---------- */
+.deletion-main section{max-width:760px;}
+.deletion-main .deletion-request{padding:clamp(20px,3vw,32px);border:1px solid var(--line);border-radius:24px;background:var(--surface);}
+.deletion-main a.deletion-button{
+  border-radius:12px;
+  background:var(--accent);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.24),0 4px 0 var(--accent-depth);
+  color:var(--accent-ink);
+  font-family:var(--font-heading);
+  font-size:15px;
+  text-decoration:none;
+}
+.deletion-main a.deletion-button:hover{background:var(--accent-bright);color:var(--accent-ink);}
+
+/* ---------- 404 ---------- */
+body .notfound-main{display:grid;place-items:center;min-height:70vh;padding:calc(var(--nav-h) + 56px) var(--gutter-x) 72px;background:var(--background);text-align:center;}
+body .notfound-card{width:100%;max-width:520px;padding:clamp(32px,6vw,56px) 24px;border:1px solid var(--line);border-radius:24px;background:var(--surface);}
+body .notfound-code{margin:0;background:none;color:var(--accent);font-family:var(--font-heading);font-size:clamp(64px,10vw,96px);font-weight:700;line-height:1;letter-spacing:-.05em;}
+body .notfound-title{margin:14px 0 0;color:var(--text);font-family:var(--font-heading);font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.2;letter-spacing:-.03em;}
+body .notfound-text{margin:12px auto 0;max-width:360px;color:var(--text-2);font-size:16px;line-height:1.6;}
+body .notfound-cta{
+  display:inline-flex;
+  align-items:center;
+  min-height:50px;
+  margin-top:28px;
+  padding:0 24px;
+  border-radius:12px;
+  background:var(--accent);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.24),0 4px 0 var(--accent-depth);
+  color:var(--accent-ink);
+  font-family:var(--font-heading);
+  font-size:15px;
+  font-weight:600;
+}
+body .notfound-cta:hover{background:var(--accent-bright);}
+
+/* room between the version block and the first section; anchors stay below the fixed navigation */
+.legal-main > p + section{margin-top:40px;}
+.legal-main [id]{scroll-margin-top:calc(var(--nav-h) + 20px);}

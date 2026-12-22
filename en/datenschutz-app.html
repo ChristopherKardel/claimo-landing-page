@@ -696,6 +696,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 }
 </style>
 <link rel="stylesheet" href="../assets/css/layout.css">
+<link rel="stylesheet" href="../assets/css/legal.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -738,7 +739,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <a class="legal-switch__link is-active" href="datenschutz-app.html">App</a>
     </div>
     </div>
-<p><strong>Version 3.7 – Last updated: 22 December 2026</strong></p>
+<p><strong>Version 3.8 – Last updated: 22 December 2026</strong></p>
 <p>Scope: the mobile Claimo app and associated server services</p>
 
 <section>
@@ -753,7 +754,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 <section>
   <h2 id="legal-3">3. Overview</h2>
-  <p>We process account and authentication details, age group, chosen wallet currency, balance and transactions, partner attribution, payout details, settings and security signals. A PayPal recipient address is payment/account identification data; we therefore do not claim to process no payment data at all. Creating a Claimo account does not require a credit card number or banking login details.</p>
+  <p>We process account and authentication details, age group, chosen wallet currency, balance and transactions, partner attribution, payout details, settings and security signals. A PayPal recipient address is payment/account identification data, as is the IBAN you provide for a bank transfer; we therefore do not claim to process no payment data at all. Creating a Claimo account does not require a credit card number or banking login details.</p>
   <p>The app does not use GPS location or request contacts, camera or microphone content. A selected profile picture remains local. External offers may independently request additional information. Partners receive a separate random attribution identifier. External offer images can contact their servers when an offer list is displayed; see section 9.</p>
 </section>
 
@@ -814,8 +815,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 <section>
   <h2 id="legal-11">11. Payouts and email delivery</h2>
-  <p>For payout requests, we process user identifier, account email, display name, reward, amount, wallet currency, redemption country/marketplace, recipient address, request/review/payment times and status, and where needed rejection reasons, review history and notes. Authorised reviewers see account, transaction and security information necessary for their decision.</p>
+  <p>For payout requests, we process user identifier, account email, display name, reward, amount, wallet currency, redemption country/marketplace, recipient address, for a bank transfer the account holder’s name and IBAN, request/review/payment times and status, and where needed rejection reasons, review history and notes. Authorised reviewers see account, transaction and security information necessary for their decision.</p>
   <p>For PayPal payouts, PayPal receives the recipient address, amount and required transaction details. The provider for European PayPal accounts is particularly PayPal (Europe) S.à r.l. et Cie, S.C.A., Luxembourg; further responsible entities depend on the recipient account’s terms.</p>
+  <p>If you choose a bank transfer, we process the account holder’s name and IBAN to pay the requested amount. We store these details in encrypted form and separately from the rest of the payout request. To carry out the transfer, our bank Revolut (Revolut Bank UAB, Lithuania, including its German branch) and the recipient account’s bank receive the name, IBAN, amount and a payment reference containing your request’s identifier. At Claimo, only authorised reviewers can access the full details while handling the request. Once the request is paid, declined or cancelled, we delete the name and IBAN from the request record. The amount and the transaction reference of the transfer are kept as an accounting voucher (section 17).</p>
   <p>Gift cards are procured from the provider or an authorised retailer. Purchasing a code does not normally require disclosure of your Claimo profile. The gift-card provider independently processes data when you redeem it. The full code is processed for delivery; Claimo payout records are normally intended to hold only a shortened reference. Legally required purchase/delivery evidence may be separately retained.</p>
   <p>Resend (Plus Five Five, Inc., USA) processes recipient address, subject, message content including any gift-card or verification code, and delivery information. This covers payout, status and email-verification messages. Information: <a href="https://resend.com/legal/privacy-policy">https://resend.com/legal/privacy-policy</a>. The bases are Article 6(1)(b) and (c) GDPR, with Article 6(1)(f) for necessary security review.</p>
 </section>
@@ -864,7 +866,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <p>Storage is limited to necessary purposes and applicable obligations. The present data model particularly provides for:</p>
   <ul>
     <li>Account, profile, wallet, transactions, linked payout requests and settings: generally for the life of the account, then deletion subject to the limited exceptions below.</li>
-    <li>Records of paid payouts: for each paid payout, the account ID, reward, amount and currency, redemption country, recipient address, request and payment time, delivery reference and, where applicable, the last four characters of a voucher code are kept as an accounting voucher, also after account deletion, until the end of the tenth calendar year after payment; they are then deleted automatically. They cannot be accessed from the app.</li>
+    <li>Records of paid payouts: for each paid payout, the account ID, reward, amount and currency, redemption country, recipient address, request and payment time, delivery or transaction reference and, where applicable, the last four characters of a voucher code are kept as an accounting voucher, also after account deletion, until the end of the tenth calendar year after payment; they are then deleted automatically. They cannot be accessed from the app. For bank transfers, the recipient address in this record is the account email, not the account holder’s name or IBAN.</li>
+    <li>Account holder’s name and IBAN for bank transfers: encrypted until the request is paid, declined or cancelled, then deleted from the request record. Revolut’s account statements and payment records may still contain these details; the statutory retention periods stated below apply to them.</li>
     <li>Own raw analytics events, sessions and installation cohorts: normally 180 days; account-related test assignments until account deletion. Processed technical delivery queues are cleared sooner.</li>
     <li>Country information for regional ad planning: A period of 180 calendar days begins when each country is first recorded. This lets us compare trends across several months. Opening the app again does not extend the period. A daily cleanup removes the information after expiry. If consent remains active, a later observation starts a new period. We remove the country information sooner if you withdraw consent or delete your account.</li>
     <li>Device links without an outstanding bonus record: after 90 days without further use; attestation logs after 90 days. Short-lived signup reservations and request counters are separately cleared promptly; abuse request counters for no more than seven days.</li>
@@ -887,7 +890,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 <section>
   <h2 id="legal-18">18. Recipients and roles</h2>
   <p>Supabase provides account/database/server services; under Supabase’s standard terms the contracting entity is Supabase Pte. Ltd., Singapore, which may use affiliates such as Supabase, Inc., USA, and subprocessors; Expo/650 Industries, Inc., USA, provides push delivery; Resend/Plus Five Five, Inc., USA, provides email delivery. Where they act on Claimo’s instructions, Article 28 GDPR processor requirements apply. Naming a service does not mean all its optional features are enabled.</p>
-  <p>Independent purposes may be pursued, depending on use, particularly by ayeT-Studios GmbH and Make Opinion GmbH/CPX Research (Germany), where applicable TheoremReach Inc. (USA), Google for authentication, Play Integrity and platform services, Meta for Facebook login, Apple for App Attest/APNs/store services, and PayPal for payments. Historical advertising services are addressed in section 10. The actual processing determines responsibility; joint controllership must be separately addressed where applicable.</p>
+  <p>Independent purposes may be pursued, depending on use, particularly by ayeT-Studios GmbH and Make Opinion GmbH/CPX Research (Germany), where applicable TheoremReach Inc. (USA), Google for authentication, Play Integrity and platform services, Meta for Facebook login, Apple for App Attest/APNs/store services, PayPal for payments, and for bank transfers Revolut Bank UAB (Lithuania) and the recipient account’s bank. Historical advertising services are addressed in section 10. The actual processing determines responsibility; joint controllership must be separately addressed where applicable.</p>
   <p>Gift-card providers receive information particularly when you redeem their products yourself. Authorities, courts and professionally confidential advisers may receive necessary information because of legal obligations or specific legal claims. You may request information about actual recipients of your data.</p>
 </section>
 
@@ -922,7 +925,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 <section>
   <h2 id="legal-24">24. Required and optional information</h2>
-  <p>An authentication address or supported provider login, age group and configured wallet currency are needed for the intended account functions; a suitable recipient address is needed to deliver a payout. A technical account may exist before setup is complete. Affected features cannot be provided without the required details.</p>
+  <p>An authentication address or supported provider login, age group and configured wallet currency are needed for the intended account functions; a suitable recipient address is needed to deliver a payout, or for a bank transfer the account holder’s name and IBAN instead. A technical account may exist before setup is complete. Affected features cannot be provided without the required details.</p>
   <p>Gender, genres, referral code, profile picture and optional consents are voluntary. Refusal of optional analytics or advertising is not a blanket condition for retaining an account or earned claims. Some personalised offers cannot be provided without information necessary for them.</p>
 </section>
 
@@ -940,7 +943,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
           <a class="footer__logo" href="index.html" aria-label="Claimo – home">
             <img class="footer__logo-img" src="../assets/img/claimo-logo.png" alt="Claimo" width="916" height="242">
           </a>
-          <p class="footer__tagline">Games, tasks and surveys – balance for confirmed goals, redeemable via PayPal or gift card.</p>
+          <p class="footer__tagline">Games, tasks and surveys – balance for confirmed goals, redeemable via PayPal, bank transfer or gift card.</p>
           <a class="footer__mail" href="mailto:contact@claimo-app.com">contact@claimo-app.com</a>
         </div>
         <nav aria-label="Explore">
@@ -981,7 +984,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       </div>
       <div class="footer__bottom">
         <p>© 2026 Claimo. All rights reserved.</p>
-        <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        <p class="footer__trademarks">Google Play is a trademark of Google LLC. PayPal is a trademark of PayPal, Inc.</p>
         <div class="lang lang--footer" role="group" aria-label="Choose language">
           <a class="lang__opt" href="../de/datenschutz-app.html" hreflang="de" lang="de" aria-current="false">DE</a>
           <a class="lang__opt" href="datenschutz-app.html" hreflang="en" lang="en" aria-current="true">EN</a>

@@ -9,6 +9,8 @@
 // Styles: assets/css/app-preview.css, behaviour: assets/js/app-preview.js.
 // Look and sizes follow Rewards-App/src/screens/dashboard (styles.ts, GamesTab,
 // TasksTab, ShopTab, ProfileTab) and src/components/FeaturedGameCard.tsx.
+// No Google Play icon next to the game rating: Google does not allow it in UI screens
+// (brand review Dec 2026); the app removed it too.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -44,15 +46,17 @@ const DATA = {
     { reward: 85, minutes: 5 },
     { reward: 210, minutes: 12 },
   ],
-  // PayPal uses the original artwork from the app. Other rewards use neutral
+  // PayPal, bank transfer and Google Play use the original artwork from the app (Google Play: keep it
+  // exactly as in Rewards-App VoucherArtwork.tsx). Other rewards use neutral
   // placeholders by kind of reward. Kind → app shop item:
   // prepaid = Visa, console = PlayStation / Nintendo,
-  // appstore = Google Play, shopping = Amazon, streaming = Netflix.
+  // shopping = Amazon, streaming = Netflix.
   vouchers: [
     { key: 'paypal', group: 'money', from: 2000 },
+    { key: 'banktransfer', group: 'money', from: 2000, currency: 'EUR' }, // the app shows it for euro wallets only
     { key: 'prepaid', group: 'money', from: 2000 },
     { key: 'console', group: 'games', from: 2000 },
-    { key: 'appstore', group: 'games', from: 2500 },
+    { key: 'googleplay', group: 'games', from: 2500 },
     { key: 'shopping', group: 'shopping', from: 2000 },
     { key: 'streaming', group: 'leisure', from: 2000 },
   ],
@@ -62,7 +66,6 @@ const DATA = {
 const VOUCHER_ICONS = {
   prepaid: '<rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 14.5h4"/>',
   console: '<path d="M6 11h4M8 9v4"/><path d="M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6L2 15a3 3 0 0 0 5.4 2l1-1.3a2 2 0 0 1 1.6-.7h4a2 2 0 0 1 1.6.7l1 1.3A3 3 0 0 0 22 15l-.7-6.4A4 4 0 0 0 17.3 5z"/>',
-  appstore: '<rect x="3" y="3" width="18" height="18" rx="4.5"/><path d="m10 8.5 5 3.5-5 3.5z"/>',
   shopping: '<path d="M5.5 7.5h13l-1 12.5h-11z"/><path d="M9 7.5V7a3 3 0 0 1 6 0v.5"/>',
   streaming: '<rect x="2.5" y="4.5" width="19" height="13" rx="2.5"/><path d="M8 21h8"/><path d="m10.5 8.5 4 2.5-4 2.5z"/>',
 };
@@ -119,7 +122,7 @@ function build(lang, a) {
                 <div class="ap-game__body">
                   <div class="ap-game__row">
                     <p class="ap-game__title">${g.title}</p>
-                    <span class="ap-meta">${img('gplay.png', 'ap-meta__store', 32, 32)}<span class="ap-meta__div"></span><b>${decimal1(g.rating)}</b>${img('star.png', 'ap-meta__star', 32, 32)}</span>
+                    <span class="ap-meta"><b>${decimal1(g.rating)}</b>${img('star.png', 'ap-meta__star', 32, 32)}</span>
                   </div>
                   ${button(`${img('btn-play.png', 'ap-btn__play', 23, 25)}${fill(t.playAndEarn, { amount: money(g.reward) })}`, 'ap-btn--start')}
                 </div>
@@ -169,9 +172,13 @@ function build(lang, a) {
               </div>
               <div class="ap-chips">${t.groups.map((g, i) => `<span class="ap-chip${i === 0 ? ' is-active' : ''}">${g}</span>`).join('')}</div>
               <div class="ap-vouchers">
-                ${DATA.vouchers.map((v) => `<div class="ap-voucher">
+                ${DATA.vouchers.filter((v) => !v.currency || v.currency === T.currency).map((v) => `<div class="ap-voucher">
                   ${v.key === 'paypal'
                     ? `<span class="ap-voucher__card ap-voucher__card--paypal">${img('paypal-card.png', 'ap-voucher__image', 441, 272)}</span>`
+                    : v.key === 'banktransfer'
+                    ? `<span class="ap-voucher__card ap-voucher__card--bank">${img('bank-icon.png', 'ap-voucher__bank-icon', 1254, 1254)}</span>`
+                    : v.key === 'googleplay'
+                    ? `<span class="ap-voucher__card ap-voucher__card--googleplay"><span class="ap-voucher__viewport">${img('google-play-gift-code.png', 'ap-voucher__gift-code', 2917, 1843)}</span></span>`
                     : `<span class="ap-voucher__card ap-voucher__card--${v.group}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${VOUCHER_ICONS[v.key]}</svg></span>`}
                   <p class="ap-voucher__name">${t.vouchers[v.key]}</p>
                   <p class="ap-voucher__from">${fill(t.from, { amount: whole(v.from) })}</p>

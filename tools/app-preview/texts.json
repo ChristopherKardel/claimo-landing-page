@@ -25,7 +25,7 @@
       {
         "tab": "shop",
         "title": "Auszahlen.",
-        "text": "PayPal oder Gutschein, ab 20 €.",
+        "text": "PayPal, Banküberweisung oder Gutschein, ab&nbsp;20&nbsp;€.",
         "hint": "Weitere Prämien sind als Platzhalter dargestellt."
       },
       {
@@ -65,9 +65,10 @@
       "from": "ab {amount}",
       "vouchers": {
         "paypal": "PayPal",
+        "banktransfer": "Banküberweisung",
         "prepaid": "Prepaid-Karte",
         "console": "Konsolen-Guthaben",
-        "appstore": "App-Store-Guthaben",
+        "googleplay": "Google Play",
         "shopping": "Shopping-Gutschein",
         "streaming": "Streaming-Gutschein"
       },
@@ -181,7 +182,7 @@
         "paypal": "PayPal",
         "prepaid": "Prepaid card",
         "console": "Console credit",
-        "appstore": "App store credit",
+        "googleplay": "Google Play",
         "shopping": "Shopping gift card",
         "streaming": "Streaming gift card"
       },
