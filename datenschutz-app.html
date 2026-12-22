@@ -738,7 +738,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <a class="legal-switch__link is-active" href="datenschutz-app.html">App</a>
     </div>
     </div>
-<p><strong>Version 3.6 – Last updated: 17 November 2026</strong></p>
+<p><strong>Version 3.7 – Last updated: 22 December 2026</strong></p>
 <p>Scope: the mobile Claimo app and associated server services</p>
 
 <section>
@@ -759,7 +759,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 <section>
   <h2 id="legal-4">4. Legal bases and device access</h2>
-  <p>Article 6(1)(b) GDPR covers processing necessary for contracts and pre-contractual steps, such as authentication, balance management, offer attribution and payouts. Article 6(1)(c) covers legal evidence and retention duties. Article 6(1)(f) covers specifically necessary security, abuse prevention, legal claims and proportionate evaluation of existing operational data. Optional usage analytics, personalisation and promotional push notifications rely on Article 6(1)(a).</p>
+  <p>Article 6(1)(b) GDPR covers processing necessary for contracts and pre-contractual steps, such as authentication, balance management, offer attribution and payouts. Article 6(1)(c) covers legal evidence and retention duties. Article 6(1)(f) covers specifically necessary security, abuse prevention, legal claims and proportionate evaluation of existing operational data. Optional usage analytics, regional ad planning, personalisation and promotional push notifications rely on Article 6(1)(a).</p>
   <p>Storing or accessing information on your device is additionally subject to section 25 of Germany’s TDDDG. The exception for strictly necessary access, for example to provide a requested login, does not cover every technically possible access. Non-essential analytics, measurement or advertising access requires prior consent. A legitimate interest under the GDPR does not replace that consent. This also applies to locally queued analytics and tracking links used for those purposes.</p>
   <p>You may withdraw consent for the future. This does not retrospectively affect processing that was lawful before withdrawal. A privacy notice does not itself give consent or replace a necessary technical access restriction.</p>
 </section>
@@ -785,6 +785,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <p>Setup records your age group and fixed wallet currency. Gender and favourite game genres are optional. In the last step, you may optionally enter a friend code; we check it and assign the referral to your account (sections 8 and 12). Language and settings are associated with your account. Before login, device language is read locally to suggest a language; IP geolocation is not used for this choice.</p>
   <p>The “Matching offers” choice (“Personalized offers” in your profile) is off by default. With consent, genres are used for ranking and a provided gender is sent to ayeT-Studios for offer selection. Genres remain in Claimo’s database. Without enabled personalisation, these fields are not used to select personalised offers. You can turn personalisation off and remove stored personalisation information using the relevant deletion feature.</p>
   <p>Our usage analytics has its own separate, default-off choice (“Improve the app”; in your profile: “Allow usage analytics”). Email status messages, personalisation and analytics are not the same consent. When you complete onboarding, we record your choices, their time and the notice version. Settings can subsequently be changed in your profile. A later change to unrelated account details is not evidence of new consent.</p>
+  <p>The “Allow regional ad planning” setting lets you consent to the country-level statistics described in section 14 independently of usage analytics. It is off by default. We record when you gave consent and which version of the notice you saw. You can change this setting in your profile at any time.</p>
 </section>
 
 <section>
@@ -834,11 +835,14 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 </section>
 
 <section>
-  <h2 id="legal-14">14. Own usage analytics and product tests</h2>
+  <h2 id="legal-14">14. Own usage analytics, product tests and regional ad planning</h2>
   <p>Optional usage analytics evaluates app opens, areas, onboarding steps, offer views/clicks and payout dialogs in our database. Events may include user attribution, time, session, platform, app version, offer, displayed reward and test variant. The designated events do not contain account email, names or raw IP.</p>
   <p>The analytics switch controls acceptance of these client events into our own database. Analytics uses an installation identifier, sessions, event queue and sometimes locally stored test variants. Such non-essential local access requires prior consent just as the resulting evaluation does (Article 6(1)(a) GDPR and section 25(1) TDDDG). Local queuing must not be used as a consent-free substitute when analytics is refused.</p>
   <p>While analytics is switched off, analytics events are not queued locally and no test variants are requested from the server or stored locally; you then receive the default variant. If you switch analytics off, the app removes locally stored test variants.</p>
   <p>Necessary operational data arises separately from account creation, actual offer starts, credits, reversals and payout requests. Limited pseudonymous operational events, direct/referral acquisition, platform, app version and random product-test assignments support accounting, security and economic evaluation. We record the time a test variant was first shown or, as a fallback, not shown only while usage analytics is switched on. Where Article 6(1)(f) is used, the right to object in section 23 applies. A test assignment does not automatically authorise additional device access without consent. Individual information may subsequently be converted into aggregated statistics.</p>
+  <p>If regional ad planning is enabled, we record the country you connect from when you open the app, where that information is available. Cloudflare, a technical service provider for our database provider Supabase, derives the country code from your IP address. For this purpose, we store the two-letter country code, the number of days recorded, the last day recorded and the expiry date against your account. The country-level statistics do not store your IP address or a more precise location.</p>
+  <p>We link the country information internally with existing account, revenue and payout data. We use the aggregate figures to plan where to spend more or less on advertising. This country information plays no role in selecting offers for your account or in decisions about payouts or account restrictions. We do not send it to ad platforms for this purpose.</p>
+  <p>The legal basis is your consent (Article 6(1)(a) GDPR). You can withdraw it with effect for the future by turning off “Allow regional ad planning” in your profile. Collection stops on your device immediately. Once the server records the withdrawal, we delete the country information linked to your account. The server requires active consent to record new country information for this purpose. If you are offline, the app syncs your withdrawal once the connection is restored.</p>
 </section>
 
 <section>
@@ -862,6 +866,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     <li>Account, profile, wallet, transactions, linked payout requests and settings: generally for the life of the account, then deletion subject to the limited exceptions below.</li>
     <li>Records of paid payouts: for each paid payout, the account ID, reward, amount and currency, redemption country, recipient address, request and payment time, delivery reference and, where applicable, the last four characters of a voucher code are kept as an accounting voucher, also after account deletion, until the end of the tenth calendar year after payment; they are then deleted automatically. They cannot be accessed from the app.</li>
     <li>Own raw analytics events, sessions and installation cohorts: normally 180 days; account-related test assignments until account deletion. Processed technical delivery queues are cleared sooner.</li>
+    <li>Country information for regional ad planning: A period of 180 calendar days begins when each country is first recorded. This lets us compare trends across several months. Opening the app again does not extend the period. A daily cleanup removes the information after expiry. If consent remains active, a later observation starts a new period. We remove the country information sooner if you withdraw consent or delete your account.</li>
     <li>Device links without an outstanding bonus record: after 90 days without further use; attestation logs after 90 days. Short-lived signup reservations and request counters are separately cleared promptly; abuse request counters for no more than seven days.</li>
     <li>Served offer data: normally 180 days; progress snapshots 30 days; started-offer attribution normally until account deletion.</li>
     <li>Push delivery logs: 180 days; disabled push tokens normally 30 days after disabling. In-app inbox: no more than 90 days or 100 entries. Push registration identifiers: until account deletion.</li>
