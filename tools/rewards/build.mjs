@@ -13,7 +13,7 @@
 // the trademark notice in the footer of every page.
 // Bank transfer: icon and gradient as in VoucherArtwork.tsx. SEPA, euro wallets only.
 // Each kind exists in the app's shop (Rewards-App src/data/mockDashboard.ts):
-// prepaid = Visa, console = PlayStation / Nintendo,
+// prepaid = Visa (off since 30 Dec 2026 until the rights are there, see CARDS), console = PlayStation / Nintendo,
 // shopping = Amazon / IKEA, fashion = H&M,
 // streaming = Netflix, rides = Uber, travel = Airbnb.
 // Do not state a number of payout options (no "50+").
@@ -44,7 +44,7 @@ const ICONS = {
 // Order in the band and the shop group each kind belongs to.
 const CARDS = [
   ['paypal', 'money'], ['banktransfer', 'money'], ['console', 'games'], ['shopping', 'shopping'], ['streaming', 'leisure'],
-  ['prepaid', 'money'], ['googleplay', 'games'], ['fashion', 'shopping'], ['travel', 'leisure'], ['rides', 'leisure'],
+  ['googleplay', 'games'], ['fashion', 'shopping'], ['travel', 'leisure'], ['rides', 'leisure'],
 ];
 
 // Cards with original brand artwork.

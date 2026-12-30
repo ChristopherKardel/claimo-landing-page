@@ -42,7 +42,7 @@
           ],
           [
             "Welche Währung hat meine Wallet?",
-            "Du wählst bei der Einrichtung einmalig USD, EUR, GBP oder CHF. Die Wahl lässt sich danach nicht ändern, auch nicht über die App-Sprache."
+            "USD, EUR, GBP oder CHF, je nach dem Land, in dem du die App einrichtest. Du kannst sie danach nicht selbst ändern, auch nicht über die App-Sprache."
           ]
         ]
       },
@@ -126,7 +126,7 @@
           ],
           [
             "Which currency does my wallet use?",
-            "You choose USD, EUR, GBP or CHF once during setup. This choice cannot be changed afterwards, not even by switching the app language."
+            "USD, EUR, GBP or CHF, depending on the country where you set up the app. You cannot change it yourself afterwards, not even by switching the app language."
           ]
         ]
       },

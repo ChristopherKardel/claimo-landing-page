@@ -54,7 +54,7 @@ const DATA = {
   vouchers: [
     { key: 'paypal', group: 'money', from: 2000 },
     { key: 'banktransfer', group: 'money', from: 2000, currency: 'EUR' }, // the app shows it for euro wallets only
-    { key: 'prepaid', group: 'money', from: 2000 },
+    // prepaid is off until the Visa rights are there: { key: 'prepaid', group: 'money', from: 2000 },
     { key: 'console', group: 'games', from: 2000 },
     { key: 'googleplay', group: 'games', from: 2500 },
     { key: 'shopping', group: 'shopping', from: 2000 },

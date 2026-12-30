@@ -73,6 +73,9 @@
 @keyframes rw-scroll{to{transform:translateX(-50%);}}
 .rw__list{display:flex;gap:var(--gap);padding-right:var(--gap);}
 
+/* One list has to fill the screen, or the end of the loop shows a gap. */
+@media (min-width:2300px){.rw{--card-w:264px;}}
+
 /* ---------- card ---------- */
 .rw-card{width:var(--card-w);flex:none;}
 .rw-card__art{

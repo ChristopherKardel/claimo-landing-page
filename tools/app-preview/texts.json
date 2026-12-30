@@ -43,7 +43,7 @@
         "profile": "Profil"
       },
       "nextPayout": "Nächste Auszahlung",
-      "playAndEarn": "Spiele und verdiene {amount}",
+      "playAndEarn": "Verdiene bis zu {amount}",
       "gamesSection": "Spiele",
       "left": "{amount} offen",
       "continuePlaying": "Weiter spielen",
@@ -158,7 +158,7 @@
         "profile": "Profile"
       },
       "nextPayout": "Next payout",
-      "playAndEarn": "Play and earn {amount}",
+      "playAndEarn": "Earn up to {amount}",
       "gamesSection": "Games",
       "left": "{amount} left",
       "continuePlaying": "Continue playing",
