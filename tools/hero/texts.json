@@ -10,6 +10,7 @@
     "ctaHow": "So funktioniert’s",
     "ctaRewards": "Prämien ansehen",
     "facts": "Kostenlos · Keine Einzahlung · Nur ab 18",
+    "bonusFact": "{amount} Willkommensbonus nach der ersten bezahlten Aufgabe",
     "voucherLabel": "Willkommensbonus",
     "footnote": "Fußnote",
     "phoneAlt": "Bildschirm „Spielen“ der Claimo-App mit dem Fortschritt zur nächsten Auszahlung und Spielangeboten",
@@ -17,7 +18,7 @@
     "noteTime": "gerade eben",
     "noteBody": "Reward erhalten: +{amount} wurden deinem Wallet gutgeschrieben.",
     "notesLabel": "Hinweise zur Startseite",
-    "bonusNote": "Willkommensbonus: derzeit einmalig 5,00 in deiner Wallet-Währung für berechtigte neue Konten nach abgeschlossenem Onboarding; einmal pro Gerät, gerätebezogene Voraussetzungen. Nicht sofort auszahlbar, erste Auszahlung ab 20,00. Alle Bedingungen: {terms}.",
+    "bonusNote": "Willkommensbonus: derzeit einmalig 5,00 in deiner Wallet-Währung für berechtigte neue Konten. Gutschrift nach der ersten bezahlten Aufgabe, also sobald die erste Belohnung aus einem Spiel, einer App-Aufgabe oder einer Umfrage gutgeschrieben ist. Einmal pro Gerät, gerätebezogene Voraussetzungen. Erste Auszahlung ab 20,00. Alle Bedingungen: {terms}.",
     "bonusTerms": "Nutzungsbedingungen der App, Ziffer&nbsp;6",
     "screenNote": "App-Ansichten mit Beispieldaten. Angebote und Beträge ändern sich; keine Verdienstgarantie. Spielgrafiken gehören ihren Inhabern."
   },
@@ -32,6 +33,7 @@
     "ctaHow": "How it works",
     "ctaRewards": "See rewards",
     "facts": "Free · No deposit · 18+ only",
+    "bonusFact": "{amount} welcome bonus after your first rewarded task",
     "voucherLabel": "Welcome bonus",
     "footnote": "Footnote",
     "phoneAlt": "The “Games” screen of the Claimo app with the progress towards the next payout and game offers",
@@ -39,7 +41,7 @@
     "noteTime": "just now",
     "noteBody": "Reward received: +{amount} was added to your wallet.",
     "notesLabel": "Notes on this page",
-    "bonusNote": "Welcome bonus: currently a one-time 5.00 in your wallet currency for eligible new accounts after completed onboarding; once per device, device-based requirements apply. Not immediately payable, first payout from 20.00. Full terms: {terms}.",
+    "bonusNote": "Welcome bonus: currently a one-time 5.00 in your wallet currency for eligible new accounts. Credited after the first rewarded task, i.e. once the first reward from a game, app task or survey has been credited. Once per device, device-based requirements apply. First payout from 20.00. Full terms: {terms}.",
     "bonusTerms": "App Terms of Use, section&nbsp;6",
     "screenNote": "App views with sample data. Offers and amounts change; no earnings guarantee. Game artwork belongs to its owners."
   }

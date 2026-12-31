@@ -38,7 +38,7 @@
           ],
           [
             "Gibt es einen Willkommensbonus?",
-            "Derzeit ja: einmalig 5,00 in deiner Wallet-Währung für berechtigte neue Konten nach abgeschlossenem Onboarding und erfüllten gerätebezogenen Voraussetzungen, nur einmal pro Gerät. Der Bonus ist nicht sofort auszahlbar; es gelten die Auszahlungsregeln."
+            "Derzeit ja: einmalig 5,00 in deiner Wallet-Währung für berechtigte neue Konten, nur einmal pro Gerät und bei erfüllten gerätebezogenen Voraussetzungen. Nach dem Onboarding ist der Bonus für dich reserviert. Gutgeschrieben wird er, sobald du deine erste Belohnung aus einem Spiel, einer App-Aufgabe oder einer Umfrage erhältst, egal wie hoch sie ist. Für die Auszahlung gelten die Auszahlungsregeln."
           ],
           [
             "Welche Währung hat meine Wallet?",
@@ -122,7 +122,7 @@
           ],
           [
             "Is there a welcome bonus?",
-            "Currently yes: a one-time 5.00 in your wallet currency for eligible new accounts after completed onboarding and satisfied device-based requirements, once per device. The bonus is not immediately payable; the payout rules apply."
+            "Currently yes: a one-time 5.00 in your wallet currency for eligible new accounts, once per device and subject to device-based requirements. After onboarding, the bonus is reserved for you. It is credited as soon as you receive your first reward from a game, app task or survey, whatever the amount. The payout rules apply to cashing out."
           ],
           [
             "Which currency does my wallet use?",

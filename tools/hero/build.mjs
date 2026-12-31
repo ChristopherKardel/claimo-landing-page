@@ -7,7 +7,7 @@
 // Writes two blocks in index.html, de/index.html and en/index.html:
 //   <!-- HERO:START --> … <!-- HERO:END -->              the hero section
 //   <!-- HERO-NOTES:START --> … <!-- HERO-NOTES:END -->  its notes, in the footer
-// Texts: tools/hero/texts.json (DE/EN). The bonus note follows the app terms 2.7,
+// Texts: tools/hero/texts.json (DE/EN). The bonus note follows the app terms 2.13,
 // section 6 — change it only after checking it there. Styles: assets/css/hero.css
 // (hero) and assets/css/layout.css (.footer__notes).
 // Amounts are in euros on every page, because the phone shows the real (euro)
@@ -53,7 +53,7 @@ function hero(lang, a) {
             <a class="btn btn--primary" href="#wie-es-funktioniert">${t.ctaHow} ${arrowDown}</a>
             <a class="btn btn--ghost" href="#belohnungen">${t.ctaRewards}</a>
           </div>
-          <p class="hero__facts" data-reveal style="--d:240ms">${t.facts}</p>
+          <p class="hero__facts" data-reveal style="--d:240ms">${t.facts}<br>${fill(t.bonusFact, { amount: bonus })}<sup><a href="#fn-bonus" aria-label="${esc(t.footnote)} 1">1</a></sup></p>
         </div>
         <div class="hero__visual" data-reveal style="--d:120ms">
           <div class="hero__device">
